@@ -85,6 +85,9 @@ The current CAD export includes the following accessory designs:
 
 These are the accessories currently represented in the design. Their final fit, usability, and load capacity have not yet been verified through physical testing.
 
+Example:
+<img width="1547" height="445" alt="Screenshot 2026-10-17 144808" src="https://github.com/user-attachments/assets/bddde43c-310c-476d-8237-4c8f60c8fc32" />
+
 ## CAD Files
 
 ### `DockWall.step`
