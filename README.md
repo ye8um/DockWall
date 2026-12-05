@@ -22,7 +22,7 @@ DockWall is a modular organizer I designed to make better use of the space aroun
 - **Adhesive mounting:** Designed to attach to a flat bookshelf surface without drilling. This still needs to be tested.
 - **CAD files:** Modeled in Fusion 360 and exported as a STEP file.
 
-## Design at a Glance
+## Design
 
 | Specification | Details |
 | --- | --- |
