@@ -1,119 +1,98 @@
-
-
 # DockWall
-
 ### A Modular Desk Organizer on the Wall
 
-A custom 3D-printed storage system that turns the wall of a bookshelf into useful desk space.
-
-**Designed in Autodesk Fusion 360 · Intended for 3D printing · STEP export included**
-
-</div>
+A 3D-printed modular storage system designed to turn the side of a bookshelf into extra desk space.
 
 ---
 
 ## Overview
 
-<img width="570" height="507" alt="image" src="https://github.com/user-attachments/assets/3c849a8d-83b6-4ebf-b957-e225a7503c19" />
+<img width="570" height="507" alt="DockWall assembled design" src="https://github.com/user-attachments/assets/3c849a8d-83b6-4ebf-b957-e225a7503c19" />
 
-DockWall is a modular organizer designed to make better use of the vertical space beside a desk. This project is inspired by the Ikea SKADIS board. DockWall combines a multi-section mounting panel, separate connectors, and interchangeable accessories for everyday items such as pencils, a mouse, and headphones.
-
-Instead of taking up more desktop area, DockWall moves storage to the wall of a nearby bookshelf. Its modular layout is intended to let accessories be repositioned as needs change.
+DockWall is a modular organizer I designed to make better use of the space around my desk. Inspired by the IKEA SKÅDIS system, it uses a grid-based panel with interchangeable accessories for storing everyday items like pencils, a mouse, and headphones.
 
 ## Features
 
-- **Modular panel:** Six nominal 240 × 240 mm sections arranged in three columns and two rows.
-- **Vertical storage:** Uses the side of a bookshelf instead of additional desktop space.
-- **40 mm grid:** Intended 40 mm center-to-center spacing for accessory placement.(Dimensions of a SKADIS board)
+- **Modular panel:** Six 240 × 240 mm sections arranged in three columns and two rows.
+- **Space-saving design:** Uses vertical space beside the desk rather than taking up more room on the desktop.
+- **40 mm grid:** Based on the intended center-to-center spacing of the IKEA SKÅDIS system.
 - **Interchangeable accessories:** Includes a pencil bin, shelf, mouse tray, and headphone rack.
-- **Separate connectors:** Custom connector bodies are designed to align and join the panel sections.
-- **3D-printable design:** Intended for fused-filament fabrication using PLA.
-- **No-drill mounting goal:** Designed for adhesive attachment to a suitable flat furniture surface, pending validation.
-- **CAD interchange:** Modeled in Fusion 360 and exported as a STEP file.
+- **Custom connectors:** Separate printed connectors join and align the panel sections.
+- **3D-printable parts:** Designed for FDM printing, with PLA as the intended material.
+- **Adhesive mounting:** Designed to attach to a flat bookshelf surface without drilling. This still needs to be tested.
+- **CAD files:** Modeled in Fusion 360 and exported as a STEP file.
 
 ## Design at a Glance
 
-| Specification | Current design |
+| Specification | Details |
 | --- | --- |
 | Project name | DockWall |
 | CAD software | Autodesk Fusion 360 |
-| CAD exchange format | STEP |
-| Intended manufacturing | FDM / fused-filament 3D printing |
+| File format | STEP |
+| Manufacturing method | FDM 3D printing |
 | Intended material | PLA |
 | Panel sections | 6 |
-| Nominal section size | 240 × 240 mm |
-| Intended overall panel size | 720 × 480 mm |
-| Intended grid spacing | 40 mm center-to-center |
-| Main body shell thickness | 3 mm |
-| Intended mounting surface | Flat side of a wooden bookshelf |
-| Mounting approach | Adhesive; validation pending |
-| Verified load capacity | Not established |
-| Physical fit testing | Pending |
+| Section size | 240 × 240 mm |
+| Overall panel size | 720 × 480 mm |
+| Grid spacing | 40 mm center-to-center |
+| Main shell thickness | 3 mm |
 
-## System Design
+## How It Works
 
-DockWall is made up of three main parts: the panel sections, panel connectors, and storage accessories.
+DockWall is built around three main components: the panel sections, connectors, and accessories.
 
 ### 1. Panel Sections
 
-The panel provides the grid where compatible accessories attach. The intended full panel area is approximately **720 × 480 mm**, assembled from six 240 × 240 mm sections.
+The panel creates the grid that the accessories attach to. The full design is approximately **720 × 480 mm**, made from six smaller 240 × 240 mm sections.
 
-Splitting the panel into smaller sections is intended to make manufacturing and assembly more manageable than producing one oversized part. The main body shell thickness was revised to 3 mm during design development to balance material use and weight.
+Breaking the panel into smaller pieces makes it easier to print and assemble than one large part. During the design process, I updated the main shell thickness to 3 mm to keep the structure relatively lightweight while still providing a solid base for the accessories.
 
 ### 2. Connectors
 
-Separate connector bodies are included to align and join the panel sections. Connector fit is important: too much clearance can allow movement, while too little can prevent assembly or damage the printed parts.
+The panel sections are joined using separate connector pieces. These help keep the sections aligned and hold the overall layout together.
 
-The connector count and fit should be confirmed against the final CAD model and assembly plan before manufacturing the full set.
+The connector fit will need to be checked during printing and assembly. A fit that is too loose could cause the panels to shift, while one that is too tight could make assembly difficult.
 
 ### 3. Accessories
 
-The current CAD export includes the following accessory designs:
+The current CAD design includes four accessories:
 
-| Accessory | Intended use |
+| Accessory | Purpose |
 | --- | --- |
-| **Pencil Bin** | Pencils and lightweight stationery |
-| **Shelf** | A small platform for compatible items |
-| **Mouse Tray** | A dedicated place to store a computer mouse |
-| **Headphone Rack** | Support for headphones when not in use |
+| **Pencil Bin** | Holds pencils |
+| **Shelf** | Platform for items |
+| **Mouse Tray** | Display computer mouse |
+| **Headphone Rack** | Holds headphones |
 
-These are the accessories currently represented in the design. Their final fit, usability, and load capacity have not yet been verified through physical testing.
+These accessories are included in the current design, but their fit and strength still need to be checked with printed prototypes.
 
-Example:
-<img width="1547" height="445" alt="Screenshot 2026-10-17 144808" src="https://github.com/user-attachments/assets/bddde43c-310c-476d-8237-4c8f60c8fc32" />
+<img width="1547" height="445" alt="DockWall accessory designs" src="https://github.com/user-attachments/assets/bddde43c-310c-476d-8237-4c8f60c8fc32" />
 
 ## CAD Files
 
-### `DockWall.step`
+### DockWall.step
 
-`DockWall.step` is the current exported CAD file. STEP is a neutral CAD interchange format that transfers solid geometry between compatible CAD applications and manufacturing workflows.
+DockWall.step is the current CAD export of the project.
 
-The export contains multiple separately named solid bodies, including:
+The file contains multiple solid bodies, including:
 
-- `Connector1` through `Connector10`
-- `Pencil_Bin`
-- `Shelf`
-- `Mouse_Tray`
-- `Headphone Rack`
+- Connector1 through Connector10
+- Pencil_Bin
+- Shelf
+- Mouse_Tray
+- Headphone Rack
 - Panel geometry
 
-A STEP file can preserve separate solid bodies, but manufacturing services may interpret multi-body files differently. Before ordering a print, confirm that the provider can identify and manufacture the bodies separately as intended.
 
 ## Bill of Materials
 
-[BOM](BOM.csv)
-Hackclub will provide $65 but I am covering the rest
+The BOM is available here:
 
+[BOM.csv](BOM.csv)
+
+Hack Club is contributing **$65 toward the project**, and I am covering the remaining cost.
 
 ## Software and Tools
 
-- **Autodesk Fusion 360** — CAD modeling and design revisions
-- **STEP** — neutral CAD exchange format for manufacturing preparation
-- **FDM 3D printing** — intended fabrication method
-- **PLA filament** — intended printed material
-- **GitHub** — project files, documentation, and version history
+- **Autodesk Fusion 360** — Modeling the parts and making design changes
 
-
-<div align="center">
-
-</div>
