@@ -1,7 +1,7 @@
 # DockWall
 ### A Modular Desk Organizer on the Wall
 
-A 3D-printed modular storage system designed to turn the side of a bookshelf into extra desk space.
+A 3D printed modular storage system
 
 ---
 
