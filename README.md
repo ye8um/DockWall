@@ -9,13 +9,12 @@ A 3D-printed modular storage system designed to turn the side of a bookshelf int
 
 <img width="570" height="507" alt="DockWall assembled design" src="https://github.com/user-attachments/assets/3c849a8d-83b6-4ebf-b957-e225a7503c19" />
 
-DockWall is a modular organizer I designed to make better use of the space around my desk. Inspired by the IKEA SKÅDIS system, it uses a grid-based panel with interchangeable accessories for storing everyday items like pencils, a mouse, and headphones.
+DockWall is a modular organizer I designed to make better use of the space around my desk. Inspired by the IKEA SKÅDIS board, it uses a grid panel with interchangeable accessories for storing everyday items like pencils, a mouse, and headphones.
 
 ## Features
 
 - **Modular panel:** Six 240 × 240 mm sections arranged in three columns and two rows.
-- **Space-saving design:** Uses vertical space beside the desk rather than taking up more room on the desktop.
-- **40 mm grid:** Based on the intended center-to-center spacing of the IKEA SKÅDIS system.
+- **40 mm grid:** Based on the intended center to center spacing of the IKEA SKÅDIS system.
 - **Interchangeable accessories:** Includes a pencil bin, shelf, mouse tray, and headphone rack.
 - **Custom connectors:** Separate printed connectors join and align the panel sections.
 - **3D-printable parts:** Designed for FDM printing, with PLA as the intended material.
@@ -65,7 +64,7 @@ The current CAD design includes four accessories:
 
 DockWall.step is the current CAD export of the project.
 
-The file contains multiple solid bodies, including:
+The file contains multiple bodies:
 
 - Connector1 through Connector10
 - Pencil_Bin
@@ -85,5 +84,5 @@ Hack Club is contributing **$65 toward the project**, and I am covering the rema
 
 ## Software and Tools
 
-- **Autodesk Fusion 360** — Modeling the parts and making design changes
+- **Autodesk Fusion 360** — Modeling the parts and making designs
 
