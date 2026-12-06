@@ -33,8 +33,8 @@ DockWall is a modular organizer I designed to make better use of the space aroun
 | Panel sections | 6 |
 | Section size | 240 × 240 mm |
 | Final size | 720 × 480 mm |
-| Grid spacing | 40 mm centers |
-| Main shell thickness | 3 mm |
+| Grid spacing | 40 mm between centers |
+| Panel shell thickness | 3 mm |
 
 ## How It Works
 
@@ -46,7 +46,7 @@ The panel creates the grid that the accessories attach to. The full design is ap
 
 ### 2. Connectors
 
-The panel sections are joined using separate connector pieces. These help keep the sections aligned and hold the overall layout together.
+The panel sections are joined using separate connector pieces. These keep the panels aligned and hold everything together. 
 
 ### 3. Accessories
 
